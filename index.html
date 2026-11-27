@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>СамГТУ — студенческая доска</title>
+  <style>
+    body {
+      max-width: 850px;
+      margin: 24px auto;
+      padding: 0 16px;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+      color: #222;
+    }
+    h1, h2 { color: #264e77; }
+    h1 { margin-bottom: 0; }
+    h2 { margin-bottom: 8px; }
+    header p { margin-top: 2px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #aaa; padding: 8px; text-align: left; }
+    th { background-color: #e4edf5; }
+    li, details { margin-bottom: 8px; }
+    summary { cursor: pointer; }
+    footer { margin-top: 28px; border-top: 1px solid #aaa; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>СамГТУ</h1>
+    <p>Самарский государственный технический университет</p>
+  </header>
+
+  <main>
+    <!-- Расписание мероприятий -->
+    <h2>Мероприятия</h2>
+    <p>Студенческая афиша с 30 ноября по 6 декабря 2026 года.</p>
+    <table>
+      <tr>
+        <th scope="col">Когда</th>
+        <th scope="col">Мероприятие</th>
+        <th scope="col">Где</th>
+      </tr>
+      <tr>
+        <td>30 ноября, 17:00</td>
+        <td>Собрание студсовета</td>
+        <td>Аудитория 204</td>
+      </tr>
+      <tr>
+        <td>3 декабря, 18:30</td>
+        <td>Студенческий спектакль «Ромео и Джульетта»</td>
+        <td>Актовый зал</td>
+      </tr>
+      <tr>
+        <td>5 декабря, 12:00</td>
+        <td>Турнир по баскетболу среди факультетов</td>
+        <td>Спортзал</td>
+      </tr>
+    </table>
+
+    <h2>Объявления</h2>
+    <ul>
+      <li>Потерял транспортную карту в синем чехле. Кажется, оставил её у автомата с кофе.
+        Если нашли, передайте, пожалуйста, на вахту.</li>
+      <li>В аудитории 204 нашлась зелёная тетрадь по физике.
+        Её можно забрать на вахте главного корпуса.</li>
+    </ul>
+
+    <h2>Вопросы студентов</h2>
+    <!-- Нажмите на вопрос, чтобы открыть ответ. -->
+    <details open>
+      <summary>Как проходит экзамен по истории?</summary>
+      <p>В прошлом году наша группа отвечала устно по билетам.
+        Как будет у нас в этом семестре, спросим на консультации.</p>
+    </details>
+    <details>
+      <summary>Где взять список тем для подготовки?</summary>
+      <p>Староста выложил список в чат группы. Посмотри в закреплённых сообщениях.</p>
+    </details>
+  </main>
+
+  <footer>
+    <p>Учебная страница по информатике. События и объявления придуманы для задания.</p>
+  </footer>
+</body>
+</html>
